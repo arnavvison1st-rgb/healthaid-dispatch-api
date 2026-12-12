@@ -1,0 +1,9 @@
+# data files are created by the program on first run
+supplies.json
+patients.json
+requests.json
+triage_logs.json
+*.tmp
+*.broken
+__pycache__/
+.venv/
